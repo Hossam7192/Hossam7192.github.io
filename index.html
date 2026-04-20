@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hossam Ali – Semantic HTML Portfolio</title>
+    <link rel="stylesheet" href="exercise.css" />
+
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#main">Portfolio</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="weather.html">Weather App</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header>
+      <h1>Hossam Ali</h1>
+      <p>IoT Engineering Student – Savonia University of Applied Sciences</p>
+      <p>
+        Based in Kuopio, Finland. I am interested in IoT systems, embedded
+        devices, and building clear project pages using semantic HTML and
+        accessibility basics.
+      </p>
+
+      <button onclick="toggleTheme()">Toggle Theme</button>
+      <button onclick="countClick()">Click Counter</button>
+      <p id="clickCountText">Clicks: 0</p>
+    </header>
+
+    <main id="main">
+      <section>
+        <h2>Portfolio / Works</h2>
+
+        <article>
+          <h3>Browser Programming Course Projects</h3>
+
+          <p>
+            This section shows examples of my work from the Browser Programming
+            course. The focus is on correct structure, semantic HTML elements,
+            and accessibility basics.
+          </p>
+
+          <ul>
+            <li>
+              <a
+                href="https://github.com/Hossam7192/browser-programming"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub Repository
+              </a>
+            </li>
+          </ul>
+
+          <figure>
+            <img
+              src="./images/browser-project.png"
+              alt="Screenshot of my browser programming repository on GitHub."
+              width="400"
+            />
+            <figcaption>
+              Screenshot of my browser programming project repository on GitHub.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/jNQXAC9IVRw"
+              title="Embedded project demonstration video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+            <figcaption>
+              Embedded video demonstration. If it does not load, you can
+              <a
+                href="https://www.youtube.com/watch?v=jNQXAC9IVRw"
+                target="_blank"
+                rel="noopener"
+              >
+                open the video on YouTube
+              </a>.
+            </figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-list">
+          <div class="skill-card">HTML</div>
+          <div class="skill-card">CSS</div>
+          <div class="skill-card">JavaScript</div>
+          <div class="skill-card">Python</div>
+          <div class="skill-card">IoT</div>
+          <div class="skill-card">LTspice</div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <article class="project-card">
+          <h3>Async JavaScript Demo</h3>
+          <p>
+            This project demonstrates asynchronous JavaScript using setTimeout,
+            Promise, async/await, and fetch.
+          </p>
+          <a
+            href="https://github.com/Hossam7192/browser-programming"
+            target="_blank"
+            rel="noopener"
+          >
+            View Project
+          </a>
+        </article>
+
+        <article class="project-card">
+          <h3>IoT Temperature System</h3>
+          <p>
+            This project uses Raspberry Pi and sensors to monitor temperature
+            and display the results clearly.
+          </p>
+          <a href="#" target="_blank" rel="noopener">View Project</a>
+        </article>
+      </section>
+      <section id="external-data">
+        <h2>External Data Demo</h2>
+        <button id="loadDataBtn">Load Data</button>
+        <div id="apiOutput">Click "Load Data"</div>
+    </section>
+
+      <section>
+        <h2>Areas of Interest</h2>
+        <ul>
+          <li>Internet of Things (IoT)</li>
+          <li>Embedded systems and Raspberry Pi</li>
+          <li>Python programming</li>
+          <li>Web development fundamentals</li>
+          <li>Semantic HTML and web accessibility</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li>
+          <a
+            href="https://github.com/Hossam7192"
+            target="_blank"
+            rel="noopener"
+          >
+            GitHub Profile
+          </a>
+        </li>
+        <li>
+          <a href="mailto:hossamali7192@gmail.com">hossamali7192@gmail.com</a>
+        </li>
+      </ul>
+
+      <p id="lastUpdated"></p>
+      <p>&copy; 2026 Hossam Ali</p>
+    </footer>
+
+    <script src="exercise.js"></script>
+  </body>
+</html>
